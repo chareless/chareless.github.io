@@ -7279,3 +7279,15 @@ a.credit {
 .contact-form-status.is-error {
   color: #e5122e;
 }
+
+/* Sürüm notlarındaki maddeler ul içinde değil; işaret kartın dışına taşıp kırpılmasın */
+.card-body > li {
+  margin-left: 1.25rem;
+  list-style: disc outside;
+}
+
+/* #version bağlantısında başlık sabit menünün altında kalmasın */
+#version,
+#update {
+  scroll-margin-top: 80px;
+}
