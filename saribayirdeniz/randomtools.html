@@ -4,7 +4,7 @@
 		<meta charset="UTF-8">
 		<meta http-equiv="X-UA-Compatible" content="IE=edge">
 		<meta name="viewport" content="width=device-width, initial-scale=1">
-		<title>Deniz Sarıbayır</title>
+		<title>Rastgele Araçlar - Deniz Sarıbayır</title>
 		<meta name="description" content="Sakarya Üniversitesi Bilgisayar Mühendisliği bölümü mezunuyum.
 			Kodlamaya ve bilgisayarlara ilgi duyuyorum. 6 yaşımdan beri bilgisayar oyunları
 			ve satranç oynuyorum. İşimi yaparken dikkatli olmaya ve detayları atlamamaya özen gösteririm. 
@@ -16,6 +16,15 @@
 		<link href="css/bootstrap.min.css" rel="stylesheet">
 		<link href="styles/main.css" rel="stylesheet">
 		<link rel="shortcut icon" href="favicon.ico"> 
+		<style>
+			.surum-sekme{justify-content:center;margin:0 0 20px}
+			.surum-sekme .nav-link{min-width:150px;margin:4px;display:flex;align-items:center;justify-content:center;padding:0 23px !important}
+			.galeri{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;align-items:flex-start}
+			.galeri figure{margin:0;text-align:center}
+			.galeri img{height:460px;width:auto;max-width:100%;object-fit:contain;border:1px solid #ddd;border-radius:8px}
+			.galeri.tek img{height:auto}
+			@media(max-width:576px){.galeri img{height:auto;width:100%}.galeri:not(.tek) figure{width:calc(50% - 8px)}}
+		</style>
 	</head>
 	<body id="top">
 		<header>
@@ -52,36 +61,33 @@
 						</div>
 					</div>
 				</div>
-				<div class="section" id="randomtools">
+				<div class="section" id="ozet">
 					<div class="container">
 						<div class="card" data-aos="fade-up" data-aos-offset="10">
 							<div class="row">
 								<div class="card-body col-lg-12 col-md-12">
 									<div class="h4 mt-0 title">Rastgele Araçlar</div>
-									<p class="category text-black">For Wındows</p>
 									<div class="row">
-										<div class="col-sm-6">
-											<div class="col-sm-6">
+										<div class="col-md-6">
+											<div class="row">
 												<div class="card-body">
-													<img src="images/dice.ico">
+													<p><strong>Android : </strong>Şans, oyun, hesaplama, kayıt ve günlük işler için 39 küçük araç tek uygulamada. Reklam içerir.</p>
+													<p><strong>Son Sürümü İndir : <a href="https://play.google.com/store/apps/details?id=com.deniz.randomtools" target="_blank">Play Store üzerinden indirmek için tıklayın.</a></strong></p>
+													<p>Çıkış Tarihi : <h7>30.06.2022 12:13:48</h7></p>
+													<p>Son Değiştirilme Tarihi : <h7>30.12.2026 01:14:05</h7></p>
+													<p>Sürüm : <h7>2.0</h7></p>
+													<p><a href="https://chareless.github.io/rastgele-araclar/gizlilik.html" target="_blank">Gizlilik Politikası</a></p>
 												</div>
 											</div>
 										</div>
-										<div class="col-sm-6">
+										<div class="col-md-6">
 											<div class="row">
 												<div class="card-body">
-													<p><strong>Açıklama : </strong>Rastgele Araçlar; yazı tura, zar atma, taş kağıt makas seçme, rastgele numara seçme,
-														kura çekme, kronometre, hatırlatıcı, hesap makinesi, para sayar, liste hesaplama,
-														yüzdelik hesaplama, not tutma, rastgele şifre oluşturma, döviz kuru görüntüleme, döviz 
-														kuru çevirme, zaman çevirme, günlük koronavirüs tablosu, dış ip adresi gösterme, geri 
-														sayım, ideal kilo ve aritmetik işlemler özellikleri olan çok amaçlı bir programdır.
-														İnternet bağlantısı olmadan tüm özellikleri tek bir yerden kullanabilmeyi amaçlar.
-														Ancak döviz işlemleri, korona tablosu ve ip adresi öğrenmek için internet bağlantısı gerekir.
-													</p>
-													<p><strong>Son Sürümü İndir : <a href="https://github.com/chareless/RandomTools-for-Windows/archive/master.zip" target="_blank">https://github.com/chareless/RandomTools-for-Windows/archive/master.zip</a></strong></p>
+													<p><strong>Windows : </strong>40'tan fazla araç tek pencerede. Kurulum gerektirmez, reklam içermez.</p>
+													<p><strong>Son Sürümü İndir : <a href="https://github.com/chareless/RandomTools-for-Windows/archive/master.zip" target="_blank">Windows için indirmek üzere tıklayın.</a></strong></p>
 													<p>Çıkış Tarihi : <h7>25.07.2020 16:50:18</h7></p>
-													<p>Son Değiştirilme Tarihi : <h7>01.09.2025 23:16:26</h7></p>
-													<p>Sürüm : <h7>8.9</h7></p>
+													<p>Son Değiştirilme Tarihi : <h7>31.12.2026</h7></p>
+													<p>Sürüm : <h7 id="windows-surum">10.0</h7></p>
 												</div>
 											</div>
 										</div>
@@ -91,40 +97,201 @@
 						</div>
 					</div>
 				</div>
-				<div class="section" id="images">
-		<div class="container">
-			<div class="card" data-aos="fade-up" data-aos-offset="10">
-				<div class="row">
-					<div class="card-body col-lg-12 col-md-12">
-						<div class="h4 mt-0 title">Görseller</div>
-						<div style="justify-self:center">
-							<img src="images/pages/randomtools/home.png">
-						</div>
-						<div class="mt-3" style="justify-self:center">
-							<img src="images/pages/randomtools/kura.png">
-						</div>
-						<div class="mt-3" style="justify-self:center">
-							<img src="images/pages/randomtools/liste.png">
-						</div>
-						<div class="mt-3" style="justify-self:center">
-							<img src="images/pages/randomtools/parasayar.png">
-						</div>
-						<div class="mt-3" style="justify-self:center">
-							<img src="images/pages/randomtools/randomsifre.png">
-						</div>
-						<div class="mt-3" style="justify-self:center">
-							<img src="images/pages/randomtools/yuzdelik.png">
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-	</div>
-				<div class="section" id="update"><a id="version"></a>
+				<div class="section" id="sekmeler">
 					<div class="container">
-						<div class="card" data-aos="fade-up" data-aos-offset="10">
+						<ul class="nav nav-pills nav-pills-primary surum-sekme" role="tablist">
+							<li class="nav-item"><a class="nav-link active" id="sekme-android" data-sekme data-target="#icerik-android" href="#android" role="tab" aria-controls="icerik-android">Android</a></li>
+							<li class="nav-item"><a class="nav-link" id="sekme-windows" data-sekme data-target="#icerik-windows" href="#windows" role="tab" aria-controls="icerik-windows">Windows</a></li>
+						</ul>
+						<div class="tab-content">
+						<div class="tab-pane fade show active" id="icerik-android" role="tabpanel" aria-labelledby="sekme-android">
+						<div class="card">
 							<div class="row">
-							<div class="card-body col-lg-12 col-md-12">
+								<div class="card-body col-lg-12 col-md-12">
+									<div class="h4 mt-0 title">Rastgele Araçlar - Android</div>
+									<p><li><strong>Şans ve karar:</strong> Yazı Tura, Zar At, Çark Çevir, Kura Çek, Sıra Belirle, Rastgele Sayı</li></p>
+<p><li><strong>Oyun gecesi:</strong> Taş Kağıt Makas, Takım Kur, Gruplu Çekiliş, Tombala Çek, Rastgele Harf, Skor Tutucu</li></p>
+<p><li><strong>Hesaplama:</strong> Hesap Makinesi, Hesap Bölüş, Yüzdelik Hesaplar, Birim Çevirici, Birim Fiyat Karşılaştır, Liste Hesapla, Para Sayar, Yakıt Masrafı, Kredi Taksiti, Gün Hesapla, İdeal Kilo</li></p>
+<p><li><strong>Kayıtlarım:</strong> To Do List, Not Defteri, Şifrelerim, Kayıtlı IBAN, Linklerim, Favori Yerler, Ödünç Defteri, İsim Listeleri</li></p>
+<p><li><strong>Pratik araçlar:</strong> Zaman Sayaçları, Sayaç, QR Kod Oluştur, Rastgele Şifre, Rastgele Renk, Renk Seçici, Pusula, Su Terazisi</li></p>
+									<p>Türkçe ve İngilizce, açık ve koyu temalıdır. Kayıtlar parolalı tek dosyaya yedeklenebilir; bu yedek Windows sürümünde de açılır.</p>
+								</div>
+							</div>
+						</div>
+						<div class="card">
+							<div class="row">
+								<div class="card-body col-lg-12 col-md-12">
+									<div class="h4 mt-0 title">Görseller</div>
+									<div class="galeri">
+										<figure><a href="images/pages/randomtools/android-ana-sayfa-acik.png" target="_blank"><img src="images/pages/randomtools/android-ana-sayfa-acik.png" width="360" height="740" loading="lazy" alt="Anasayfa"></a><figcaption>Anasayfa</figcaption></figure>
+										<figure><a href="images/pages/randomtools/android-ana-sayfa-koyu.png" target="_blank"><img src="images/pages/randomtools/android-ana-sayfa-koyu.png" width="360" height="740" loading="lazy" alt="Koyu tema"></a><figcaption>Koyu tema</figcaption></figure>
+										<figure><a href="images/pages/randomtools/android-gruplu-cekilis.png" target="_blank"><img src="images/pages/randomtools/android-gruplu-cekilis.png" width="360" height="740" loading="lazy" alt="Gruplu Çekiliş"></a><figcaption>Gruplu Çekiliş</figcaption></figure>
+										<figure><a href="images/pages/randomtools/android-renk-secici.png" target="_blank"><img src="images/pages/randomtools/android-renk-secici.png" width="360" height="740" loading="lazy" alt="Renk Seçici"></a><figcaption>Renk Seçici</figcaption></figure>
+										<figure><a href="images/pages/randomtools/android-todo.png" target="_blank"><img src="images/pages/randomtools/android-todo.png" width="360" height="740" loading="lazy" alt="To Do List"></a><figcaption>To Do List</figcaption></figure>
+										<figure><a href="images/pages/randomtools/android-yazi-tura.png" target="_blank"><img src="images/pages/randomtools/android-yazi-tura.png" width="360" height="740" loading="lazy" alt="Yazı Tura"></a><figcaption>Yazı Tura</figcaption></figure>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="card">
+							<div class="row">
+								<div class="card-body col-lg-12 col-md-12">
+									<div class="h4 mt-0 title">Sürüm Notları v2.0</div>
+									<p><li>17 yeni araç eklendi: Takım Kur, Tombala Çek, Rastgele Harf, Skor Tutucu, Sıra Belirle, Hesap Bölüş, Birim Çevirici, Birim Fiyat Karşılaştır, Yakıt Masrafı, Kredi Taksiti, Gün Hesapla, Ödünç Defteri, İsim Listeleri, Sayaç, QR Kod Oluştur, Pusula ve Su Terazisi.</li></p>
+									<p><li>Anasayfaya arama, kategoriler, favoriler ve son kullanılanlar eklendi.</li></p>
+									<p><li>Şifre ve IBAN ekranlarına parmak izi ya da ekran kilidi eklendi. Kayıtlı şifreler telefonda şifrelenerek saklanıyor.</li></p>
+									<p><li>Kayıtlı şifreler artık Android'in otomatik yedeğine girmiyor, yeni telefona "Yedekle ve geri yükle" ile taşınıyor.</li></p>
+									<p><li>İngilizce dil seçeneği eklendi.</li></p>
+									<p><li>Araçları ana ekrana kısayol olarak ekleme, yazı tura ve zar için widget eklendi.</li></p>
+									<p><li>Sonuç paylaşma eklendi.</li></p>
+									<p><li>Menüye "20 dakika reklamsız kullan" eklendi. İsteyen bir reklam izleyip 20 dakika boyunca tam ekran reklam görmüyor, anasayfadaki reklam bandı kalıyor.</li></p>
+									<p><h7>30.12.2026 01:14:05</h7></p>
+								</div>
+								<div class="card-body col-lg-12 col-md-12">
+									<div class="h4 mt-0 title">Sürüm Notları v1.9</div>
+									<p><li>Yedekle ve geri yükle eklendi. Kayıtlar parolalı tek dosyaya alınıp başka telefonda geri yüklenebiliyor, sonuç geçmişi isteğe bağlı eklenebiliyor.</li></p>
+									<p><li>Çark çevirme eklendi. İstenen seçenekler yazılıp çark döndürülebiliyor.</li></p>
+									<p><li>Taş kağıt makasa cihaza karşı oynama eklendi.</li></p>
+									<p><li>Geçmişi temizleme eklendi. Hangi araçta kaç sonuç olduğu gösterilip onay alınıyor.</li></p>
+									<p><li>Anasayfaya aşağıda kart kaldığını gösteren "Daha fazla araç" düğmesi eklendi.</li></p>
+									<p><li>Anasayfanın altına reklam bandı ve beş araç kullanımında bir tam ekran reklam eklendi. Reklamlar kişiselleştirilmez.</li></p>
+									<p><li>Menüye gizlilik politikası eklendi.</li></p>
+									<p><h7>29.12.2026 23:41:07</h7></p>
+								</div>
+								<div class="card-body col-lg-12 col-md-12">
+									<div class="h4 mt-0 title">Sürüm Notları v1.8</div>
+									<p><li>Gruplu çekiliş eklendi. Hediyeleşme için torba usulü çekiliş ve ikili/gruplu eşleştirme seçeneği mevcut.</li></p>
+									<p><li>To Do List eklendi.</li></p>
+									<p><li>Rastgele renk üretici eklendi.</li></p>
+									<p><li>Renk seçici eklendi. HEX, RGB veya renk adı yazılarak renk görüntülenebiliyor.</li></p>
+									<p><li>Açık tema ve koyu tema seçimi eklendi, tüm sayfaların tasarımı yenilendi.</li></p>
+									<p><li>Yazı tura, taş kağıt makas ve zar atma için görsel efektler eklendi.</li></p>
+									<p><li>Rastgele sayı, şifre, renk, kura, çekiliş, yazı tura, taş kağıt makas ve zar için geçmiş eklendi.</li></p>
+									<p><li>IBAN, link, şifre, yer, not ve ürün listelerinde sıralama düzenleme eklendi.</li></p>
+									<p><li>Anasayfadaki kartların yerleri düzenlenebilir hale getirildi.</li></p>
+									<p><li>Not defterine birden fazla not kaydetme, düzenleme, sıralama ve silme eklendi.</li></p>
+									<p><li>Liste hesaplamada ürün düzenleme ve silme eklendi.</li></p>
+									<p><li>Favori yerler paylaşılabilir hale getirildi. Harita linkinden yer kaydetme eklendi.</li></p>
+									<p><li>Anasayfaya geliştirici bilgileri eklendi.</li></p>
+									<p><li>Rastgele şifre sayfasındaki görünüm hatası giderildi.</li></p>
+									<p><li>Favori yer güncellenirken konumun sıfırlanması ve zaman sayaçlarındaki kapanma hatası giderildi.</li></p>
+									<p><h7>29.12.2026 20:26:45</h7></p>
+								</div>
+								<div class="card-body col-lg-12 col-md-12">
+									<div class="h4 mt-0 title">Sürüm Notları v1.7</div>
+									<p><li>Layout düzenlemeleri yapıldı.</li></p>
+									<p><h7>11.08.2025 23:08:54</h7></p>
+								</div>
+								<div class="card-body col-lg-12 col-md-12">
+									<div class="h4 mt-0 title">Sürüm Notları v1.6</div>
+									<p><li>Layout düzenlemeleri yapıldı.</li></p>
+									<p><h7>09.08.2025 22:33:53</h7></p>
+								</div>
+								<div class="card-body col-lg-12 col-md-12">
+									<div class="h4 mt-0 title">Sürüm Notları v1.5</div>
+									<p><li>IBAN bilgisi güncelleme eklendi.</li></p>
+									<p><li>Favori yer güncelleme eklendi.</li></p>
+									<p><h7>06.08.2025 02:28:00</h7></p>
+								</div>
+								<div class="card-body col-lg-12 col-md-12">
+									<div class="h4 mt-0 title">Sürüm Notları v1.4</div>
+									<p><li>Görsel hata giderildi.</li></p>
+									<p><h7>31.10.2022 22:57:18</h7></p>
+								</div>
+								<div class="card-body col-lg-12 col-md-12">
+									<div class="h4 mt-0 title">Sürüm Notları v1.3</div>
+									<p><li>Link kaydetme eklendi.</li></p>
+									<p><h7>23.10.2022 21:31:22</h7></p>
+								</div>
+								<div class="card-body col-lg-12 col-md-12">
+									<div class="h4 mt-0 title">Sürüm Notları v1.2</div>
+									<p><li>Şifre kaydetme aracındaki "şifre" seçeneğine tıklandığında ilgili şifreyi panoya kopyalama eklendi.</li></p>
+									<p><li>IBAN kaydetme eklendi.(IBAN kaydetme aracındaki itemlere uzun basıldığında veya "iban" seçeneğine tıklandığında ilgili IBAN adresini panoya kopyalıyor.)</li></p>
+									<p><h7>20.10.2022 00:04:37</h7></p>
+								</div>
+								<div class="card-body col-lg-12 col-md-12">
+									<div class="h4 mt-0 title">Sürüm Notları v1.1</div>
+									<p><li>Şifre kaydetme eklendi.</li></p>
+									<p><h7>31.07.2022 15:21:33</h7></p>
+								</div>
+								<div class="card-body col-lg-12 col-md-12">
+									<div class="h4 mt-0 title">Sürüm Notları v1.0</div>
+									<p><li>Yazı tura eklendi.</li></p>
+									<p><li>Taş kağıt makas eklendi.</li></p>
+									<p><li>Zar atma eklendi. Tek zar veya çift zar seçeneği mevcut.</li></p>
+									<p><li>Kura çekme eklendi.</li></p>
+									<p><li>Rastgele numara oluşturma eklendi.</li></p>
+									<p><li>Rastgele şifre oluşturma eklendi.</li></p>
+									<p><li>Not kaydetme eklendi.</li></p>
+									<p><li>Hesap makinesi eklendi.</li></p>
+									<p><li>Yüzdelik hesaplar eklendi.</li></p>
+									<p><li>Liste hesaplama eklendi.</li></p>
+									<p><li>Para sayma eklendi eklendi.</li></p>
+									<p><li>İdeal kilo hesaplama eklendi eklendi.</li></p>
+									<p><li>Yer kaydetme eklendi.</li></p>
+									<p><li>Kronometre eklendi.</li></p>
+									<p><li>Geri sayım eklendi.</li></p>
+									<p><h7>30.06.2022 12:13:48</h7></p>
+								</div>
+							</div>
+						</div>
+						</div>
+						<div class="tab-pane fade" id="icerik-windows" role="tabpanel" aria-labelledby="sekme-windows">
+						<div class="card">
+							<div class="row">
+								<div class="card-body col-lg-12 col-md-12">
+									<div class="h4 mt-0 title">Rastgele Araçlar - Windows</div>
+									<p><li><strong>Şans ve karar:</strong> Yazı Tura, Zar At, Çark Çevir, Kura Çek, Sıra Belirle, Rastgele Sayı</li></p>
+<p><li><strong>Oyun gecesi:</strong> Taş Kağıt Makas, Takım Kur, Gruplu Çekiliş, Tombala Çek, Rastgele Harf, Skor Tutucu</li></p>
+<p><li><strong>Hesaplama:</strong> Hesap Makinesi, Hesap Bölüş, Yüzdelik Hesaplar, Birim Çevirici, Zaman Çevirici, Birim Fiyat Karşılaştır, Döviz ve Altın, Liste Hesapla, Para Sayar, Yakıt Masrafı, Kredi Taksiti, Gün Hesapla, İdeal Kilo</li></p>
+<p><li><strong>Kayıtlarım:</strong> To Do List, Not Defteri, Hatırlatıcı, Şifrelerim, Kayıtlı IBAN, Linklerim, Favori Yerler, Ödünç Defteri, İsim Listeleri</li></p>
+<p><li><strong>Pratik araçlar:</strong> Zaman Sayaçları, Sayaç, QR Kod Oluştur, Rastgele Şifre, Rastgele Renk, Renk Seçici, IP Adresim</li></p>
+									<p>Türkçe ve İngilizce, açık ve koyu temalıdır. Kayıtlarınız parolalı tek dosyaya yedeklenir; bu yedek Android uygulamasında da açılır, Android'in yedeği de burada açılır.
+									İnternet yalnızca döviz ve altın, dış IP adresi, kısa harita bağlantıları ve güncelleme denetimi için gerekir.</p>
+									<p><strong>Kurulum:</strong> İndirdiğiniz zip dosyasını bir klasöre çıkarıp <strong>RandomTools.exe</strong> dosyasını açın. Windows 10 veya 11 gerekir. 8.9 ve önceki sürümdeki notunuzu almak için
+									Not Defteri'ndeki "Eski notu al" düğmesiyle eski klasördeki not.txt dosyasını seçin.</p>
+									<p>Kaynak kodu : <a href="https://github.com/chareless/RandomTools" target="_blank">https://github.com/chareless/RandomTools</a></p>
+								</div>
+							</div>
+						</div>
+						<div class="card">
+							<div class="row">
+								<div class="card-body col-lg-12 col-md-12">
+									<div class="h4 mt-0 title">Görseller</div>
+									<div class="galeri">
+										<figure><a href="images/pages/randomtools/win-ana.png" target="_blank"><img src="images/pages/randomtools/win-ana.png" width="720" height="760" loading="lazy" alt="Ana pencere"></a><figcaption>Ana pencere</figcaption></figure>
+										<figure><a href="images/pages/randomtools/win-ana-koyu.png" target="_blank"><img src="images/pages/randomtools/win-ana-koyu.png" width="720" height="760" loading="lazy" alt="Koyu tema"></a><figcaption>Koyu tema</figcaption></figure>
+										<figure><a href="images/pages/randomtools/win-cark.png" target="_blank"><img src="images/pages/randomtools/win-cark.png" width="480" height="760" loading="lazy" alt="Çark Çevir"></a><figcaption>Çark Çevir</figcaption></figure>
+										<figure><a href="images/pages/randomtools/win-doviz.png" target="_blank"><img src="images/pages/randomtools/win-doviz.png" width="520" height="720" loading="lazy" alt="Döviz ve Altın"></a><figcaption>Döviz ve Altın</figcaption></figure>
+										<figure><a href="images/pages/randomtools/win-hesap.png" target="_blank"><img src="images/pages/randomtools/win-hesap.png" width="400" height="660" loading="lazy" alt="Hesap Makinesi"></a><figcaption>Hesap Makinesi</figcaption></figure>
+										<figure><a href="images/pages/randomtools/win-cekilis.png" target="_blank"><img src="images/pages/randomtools/win-cekilis.png" width="460" height="640" loading="lazy" alt="Gruplu Çekiliş"></a><figcaption>Gruplu Çekiliş</figcaption></figure>
+										<figure><a href="images/pages/randomtools/win-birim.png" target="_blank"><img src="images/pages/randomtools/win-birim.png" width="460" height="640" loading="lazy" alt="Birim Çevirici"></a><figcaption>Birim Çevirici</figcaption></figure>
+										<figure><a href="images/pages/randomtools/win-qr.png" target="_blank"><img src="images/pages/randomtools/win-qr.png" width="460" height="760" loading="lazy" alt="QR Kod Oluştur"></a><figcaption>QR Kod Oluştur</figcaption></figure>
+									</div>
+								</div>
+							</div>
+						</div>
+<a id="version"></a>
+						<div class="card">
+							<div class="row">
+								<div class="card-body col-lg-12 col-md-12">
+									<div class="h4 mt-0 title">Sürüm Notları v10.0</div>
+									<p><li>Program baştan yazıldı. Bütün araçlar aranabilen tek pencerede; favoriler, son kullanılanlar ve sıralama eklendi.</li></p>
+									<p><li>Android sürümündeki araçlar eklendi: çark, gruplu çekiliş, takım kurma, tombala, skor tutucu, hesap bölüşme, birim çevirici, kredi, yakıt, QR kod, renk araçları, şifre, IBAN, link, yer, ödünç kayıtları ve diğerleri.</li></p>
+									<p><li>Türkçe ve İngilizce dil seçeneği, açık ve koyu tema eklendi.</li></p>
+									<p><li>Parolalı yedekleme ve geri yükleme eklendi. Yedekler Android sürümüyle ortaktır.</li></p>
+									<p><li>Not defterine birden fazla not kaydetme eklendi. Kayıtlar artık program güncellenince silinmiyor.</li></p>
+									<p><li>Döviz kuru, altın ve döviz çevirme tek ekranda birleştirildi. Merkez Bankası'ndaki bütün kurlar eklendi, çalışmayan çevirme düzeltildi.</li></p>
+									<p><li>Zaman çevirmedeki yanlış saniye-yıl hesabı düzeltildi.</li></p>
+									<p><li>Rastgele sayıda en büyük sayının hiç çıkmaması düzeltildi, eksi sayılar eklendi.</li></p>
+									<p><li>Kaçırılabilen hatırlatıcılar ve zamanla geri kalan kronometre ile geri sayım düzeltildi. Pencereleri kapansa da çalışmaya devam ediyorlar.</li></p>
+									<p><li>Boş ya da hatalı girişlerde araçların kapanmasına yol açan hatalar giderildi.</li></p>
+									<p><li>İnternet beklenirken programın donması giderildi.</li></p>
+									<p><li>Program 3,9 MB yerine 0,8 MB ve tek dosya.</li></p>
+									<p><li>Korona aracı kaldırıldı. Aritmetik işlemler hesap makinesine taşındı.</li></p>
+									<p><h7>31.12.2026</h7></p>
+								</div>
+								<div class="card-body col-lg-12 col-md-12">
 									<div class="h4 mt-0 title">Sürüm Notları v8.9</div>
 									<p><li>Kur bilgilerine erişimdeki hata giderildi.</li></p>
 									<p><h7>01.09.2025 23:16:26</h7></p>
@@ -253,6 +420,8 @@
 								</div>
 							</div>
 						</div>
+						</div>
+						</div>
 					</div>
 				</div>
 			</div>
@@ -270,5 +439,18 @@
 		<script src="js/now-ui-kit.js?v=1.1.0"></script>
 		<script src="js/aos.js"></script>
 		<script src="scripts/main.js"></script>
+		<script>
+			// Adresteki #android, #windows, #web ya da #version ilgili sekmeyi açar.
+			(function () {
+				function ac() {
+					var h = location.hash.slice(1), s = h === 'version' ? 'windows' : h, b = s && document.getElementById('sekme-' + s);
+					if (!b) return;
+					$(b).tab('show');
+					setTimeout(function () { (document.getElementById(h === 'version' ? 'version' : 'sekmeler') || b).scrollIntoView(); }, 200);
+				}
+				$('[data-sekme]').on('click', function (e) { e.preventDefault(); if (location.hash === $(this).attr('href')) ac(); else location.hash = $(this).attr('href'); });
+				$(window).on('hashchange load', ac);
+			})();
+		</script>
 	</body>
 </html>

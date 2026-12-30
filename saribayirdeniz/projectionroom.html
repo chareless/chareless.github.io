@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="tr">
+	<head>
+		<meta charset="UTF-8">
+		<meta http-equiv="X-UA-Compatible" content="IE=edge">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>Projeksiyon Odası - Deniz Sarıbayır</title>
+		<meta name="description" content="Sakarya Üniversitesi Bilgisayar Mühendisliği bölümü mezunuyum.
+			Kodlamaya ve bilgisayarlara ilgi duyuyorum. 6 yaşımdan beri bilgisayar oyunları
+			ve satranç oynuyorum. İşimi yaparken dikkatli olmaya ve detayları atlamamaya özen gösteririm. 
+			Lise yıllarımın başından beri en büyük hayalim herkesin oynadığı bir mobil oyun veya
+			bilgisayar oyunu yapmaktır. Bu hayalimi gerçekleştirme yolunda ilerlemek istiyorum."/>
+		<link href="https://fonts.googleapis.com/css?family=Montserrat:400,700,200" rel="stylesheet">
+		<link href="https://maxcdn.bootstrapcdn.com/font-awesome/latest/css/font-awesome.min.css" rel="stylesheet">
+		<link href="css/aos.css" rel="stylesheet">
+		<link href="css/bootstrap.min.css" rel="stylesheet">
+		<link href="styles/main.css" rel="stylesheet">
+		<link rel="shortcut icon" href="favicon.ico"> 
+		<style>
+			.surum-sekme{justify-content:center;margin:0 0 20px}
+			.surum-sekme .nav-link{min-width:150px;margin:4px;display:flex;align-items:center;justify-content:center;padding:0 23px !important}
+			.galeri{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;align-items:flex-start}
+			.galeri figure{margin:0;text-align:center}
+			.galeri img{height:460px;width:auto;max-width:100%;object-fit:contain;border:1px solid #ddd;border-radius:8px}
+			.galeri.tek img{height:auto}
+			@media(max-width:576px){.galeri img{height:auto;width:100%}.galeri:not(.tek) figure{width:calc(50% - 8px)}}
+		</style>
+	</head>
+	<body id="top">
+		<header>
+			<div class="profile-page sidebar-collapse">
+				<nav class="navbar navbar-expand-lg fixed-top navbar-transparent bg-primary" color-on-scroll="400">
+					<div class="container">
+						<div class="navbar-translate"><a class="navbar-brand" href="#" rel="tooltip"></a>
+							<button class="navbar-toggler navbar-toggler" type="button" data-toggle="collapse" data-target="#navigation" aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-bar bar1"></span><span class="navbar-toggler-bar bar2"></span><span class="navbar-toggler-bar bar3"></span></button>
+						</div>
+						<div class="col-md-3">
+							<a class="nav-link smooth-scroll" href="index.html"><img src = "images/logo.png" width="100%" alt="logo"/></a>
+						</div>
+						<div class="collapse navbar-collapse justify-content-end" id="navigation">
+							<ul class="navbar-nav">
+								<li class="nav-item"><a class="nav-link smooth-scroll" href="blog.html">Siteye Dön</a></li>
+							</ul>
+						</div>
+					</div>
+				</nav>
+			</div>
+		</header>
+		<div class="page-content">
+			<div>
+				<div class="profile-page">
+					<div class="wrapper">
+						<div class="page-header page-header-large" filter-color="#581845">
+							<div class="page-header-image" data-parallax="true" style="background-image: url('images/cc-bg-1.jpg');"></div>
+							<div class="container">
+								<div class="content-center">
+									<div class="cc-profile-image"><a><img src="images/projectionroom.svg" alt="Image"/></a></div>
+									<div class="h1 title">Projeksiyon Odası</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="section" id="ozet">
+					<div class="container">
+						<div class="card" data-aos="fade-up" data-aos-offset="10">
+							<div class="row">
+								<div class="card-body col-lg-12 col-md-12">
+									<div class="h4 mt-0 title">Projeksiyon Odası</div>
+									<div class="row">
+										<div class="col-md-6">
+											<div class="row">
+												<div class="card-body">
+													<p><strong>Browser : </strong>IMDb puanlarınızı bir izleme arşivi panosuna çeviren çok kullanıcılı web uygulaması.</p>
+													<p><strong>Canlı : <a href="https://projectionroom.runasp.net" target="_blank">https://projectionroom.runasp.net</a></strong></p>
+													<p>Çıkış Tarihi : <h7>29.08.2026 08:46:51</h7></p>
+													<p>Son Değiştirilme Tarihi : <h7>05.09.2026 00:04:32</h7></p>
+													<p>Sürüm : <h7>2.0</h7></p>
+												</div>
+											</div>
+										</div>
+										<div class="col-md-6">
+											<div class="row">
+												<div class="card-body">
+													<p><strong>Android : </strong>Aynı pano telefonda, hesapsız ve internetsiz de çalışır. Reklam içermez.</p>
+													<p><strong>Yakında Play Store'da.</strong></p>
+													<p>Sürüm : <h7>1.0 (hazırlanıyor)</h7></p>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="section" id="sekmeler">
+					<div class="container">
+						<ul class="nav nav-pills nav-pills-primary surum-sekme" role="tablist">
+							<li class="nav-item"><a class="nav-link active" id="sekme-web" data-sekme data-target="#icerik-web" href="#web" role="tab" aria-controls="icerik-web">Browser</a></li>
+							<li class="nav-item"><a class="nav-link" id="sekme-android" data-sekme data-target="#icerik-android" href="#android" role="tab" aria-controls="icerik-android">Android</a></li>
+						</ul>
+						<div class="tab-content">
+						<div class="tab-pane fade show active" id="icerik-web" role="tabpanel" aria-labelledby="sekme-web">
+						<div class="card">
+							<div class="row">
+								<div class="card-body col-lg-12 col-md-12">
+									<div class="h4 mt-0 title">Projeksiyon Odası - Browser</div>
+									<p><a href="https://projectionroom.runasp.net" target="_blank"
+rel="noopener">Projeksiyon Odası</a>, IMDb'deki puanlarınızı bir izleme arşivi panosuna çeviren,
+ASP.NET Core MVC ile yazılmış çok kullanıcılı bir web uygulaması. IMDb'nin kendi "Your Ratings →
+Export" dosyasını yüklüyorsunuz; uygulama toplam izleme sürenizi, tür ve yönetmen
+kırılımlarınızı, puanlama alışkanlıklarınızı ve kalabalıktan nerede ayrıştığınızı çıkarıyor.
+Site IMDb'ye hiç bağlanmıyor, kazıma yapmıyor.</p>
+
+<p>Projenin asıl meselesi ne bilmediğini söylemek. Bir dizinin toplam süresini bulmak için kaç
+bölüm olduğunu bilmek gerekiyor, ama dışa aktarma bunu içermiyor. Eksik bilgi Wikidata ve TVmaze
+gibi açık kaynaklardan tamamlanıyor; yine de çıkan toplam bir <em>tahmin</em> ve arayüz bunu
+gizlemiyor: sayıların önünde ≈ duruyor, her satır değerin nereden geldiğini yazıyor, bulunamayan
+başlıklar toplama hiç katılmıyor. Bir sayı yanlışsa ya da hiç yoksa kendiniz düzeltebiliyorsunuz;
+girdiğiniz değer yalnızca sizin panonuzda geçerli ve arşivinizi yeniden yüklediğinizde korunuyor.
+Panodaki her yorum — izleyici profili, puanlama karakteri, Beş Faktör göstergeleri, benzediğiniz
+karakter — elle yazılmış değil, arşivden hesaplanıyor ve veri yetersizse cümle hiç kurulmuyor.</p>
+
+<p>İsteğe bağlı bir <strong>yapay zeka sentezi</strong> bu kartları tek yoruma bağlıyor: hangi
+okumaların birbirini desteklediğini, nerede çeliştiğini yazıyor. Sağlayıcı <strong>Groq</strong>,
+model <strong>qwen3.8-27b</strong> — adaylar aynı istemle denendi, istenen biçimi ve kuralları
+eksiksiz tutturan ve en hızlı yanıt veren bu oldu. Sayıları yine sunucu hesaplıyor; model
+yalnızca yorumluyor ve kendisine verilmeyen bir sayıyı yazamıyor. Yorum yeni bir CSV
+yüklendiğinde bir kez üretilip saklanıyor, sayfa yenilemek yeniden üretim tetiklemiyor;
+özelliği kapatırsanız siliniyor.</p>
+
+<p>Profilini herkese açanlar için bir <strong>eşleştirme</strong> var: ortak başlık oranı, aynı
+başlıklara verilen puanların uyumu ve tür dağılımı karşılaştırılıp izleme profili size benzeyenler
+öneriliyor — en az sekiz ortak başlık şartıyla, mesajlaşma olmadan. Hesap tarafında e-posta ve
+doğum bilgisi <strong>AES-256-GCM</strong> ile şifreli, şifreler ve kurtarma kodları PBKDF2 ile
+hash'li. Kayıtta <strong>KVKK aydınlatma ve açık rıza onayı zorunlu</strong> ve her onay,
+onaylandığı metnin tamamıyla birlikte kanıt olarak saklanıyor; ayrı bir gizlilik politikası
+sayfası hangi verinin neden işlendiğini, yapay zeka servisine tam olarak neyin gönderildiğini ve
+hesabınızı sildiğinizde neyin silinip neyin kaldığını tek tek sayıyor.</p>
+								</div>
+							</div>
+						</div>
+						<div class="card">
+							<div class="row">
+								<div class="card-body col-lg-12 col-md-12">
+									<div class="h4 mt-0 title">Görseller</div>
+									<div class="galeri tek">
+										<figure><a href="images/pages/projectionroom/web-giris.png" target="_blank"><img src="images/pages/projectionroom/web-giris.png" width="1280" height="860" loading="lazy" alt="Giriş sayfası"></a><figcaption>Giriş sayfası</figcaption></figure>
+									</div>
+								</div>
+							</div>
+						</div>
+						</div>
+						<div class="tab-pane fade" id="icerik-android" role="tabpanel" aria-labelledby="sekme-android">
+						<div class="card">
+							<div class="row">
+								<div class="card-body col-lg-12 col-md-12">
+									<div class="h4 mt-0 title">Projeksiyon Odası - Android</div>
+									<p>Projeksiyon Odası panosunun Android uygulamasıdır. Henüz Play Store'da yayınlanmadı.</p>
+									<p><li><strong>Sadece bu cihazda:</strong> hesap gerekmez, arşiviniz telefondan çıkmaz.</li></p>
+									<p><li><strong>Hesabımla:</strong> arşiviniz sitedeki panoyla eşitlenir, internet yokken de çalışır.</li></p>
+									<p><li>IMDb'den indirdiğiniz puan dosyasını yükleyince toplam süre, ortalamalar ve arşiviniz oluşur. En az 40 puanlanmış başlıkta analizler açılır.</li></p>
+									<p><li>Arşiv, parolalı dosyaya yedeklenebilir; Excel ve JSON olarak alınabilir.</li></p>
+									<p>Görsellerdeki puanlar örnektir.</p>
+								</div>
+							</div>
+						</div>
+						<div class="card">
+							<div class="row">
+								<div class="card-body col-lg-12 col-md-12">
+									<div class="h4 mt-0 title">Görseller</div>
+									<div class="galeri">
+										<figure><a href="images/pages/projectionroom/android-pano.png" target="_blank"><img src="images/pages/projectionroom/android-pano.png" width="540" height="1068" loading="lazy" alt="Pano"></a><figcaption>Pano</figcaption></figure>
+										<figure><a href="images/pages/projectionroom/android-arsiv.png" target="_blank"><img src="images/pages/projectionroom/android-arsiv.png" width="540" height="1068" loading="lazy" alt="Arşiv"></a><figcaption>Arşiv</figcaption></figure>
+										<figure><a href="images/pages/projectionroom/android-ayarlar.png" target="_blank"><img src="images/pages/projectionroom/android-ayarlar.png" width="540" height="1068" loading="lazy" alt="Ayarlar"></a><figcaption>Ayarlar</figcaption></figure>
+									</div>
+								</div>
+							</div>
+						</div>
+						</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<footer class="footer">
+			<div class="container text-center"><a class="cc-facebook btn btn-link" href="https://www.facebook.com/denizsrbyr" target="_blank"><i class="fa fa-facebook fa-2x " aria-hidden="true"></i></a><a class="cc-globe btn btn-link " href="https://linktr.ee/mrchareless" target="_blank"><i class="fa fa-globe fa-2x " aria-hidden="true"></i></a><a class="cc-instagram btn btn-link" href="https://www.instagram.com/denizsrbyr" target="_blank"><i class="fa fa-instagram fa-2x " aria-hidden="true"></i></a></div>
+			<div class="h4 title text-center">Deniz Sarıbayır</div>
+			<div class="text-center text-muted">
+				<p>&copy; Creative CV. All rights reserved.<br>Design - <a class="credit" href="https://templateflip.com" target="_blank">TemplateFlip</a></p>
+			</div>
+		</footer>
+		<script src="js/core/jquery.3.2.1.min.js"></script>
+		<script src="js/core/popper.min.js"></script>
+		<script src="js/core/bootstrap.min.js"></script>
+		<script src="js/now-ui-kit.js?v=1.1.0"></script>
+		<script src="js/aos.js"></script>
+		<script src="scripts/main.js"></script>
+		<script>
+			// Adresteki #android, #windows, #web ya da #version ilgili sekmeyi açar.
+			(function () {
+				function ac() {
+					var h = location.hash.slice(1), s = h === 'version' ? 'windows' : h, b = s && document.getElementById('sekme-' + s);
+					if (!b) return;
+					$(b).tab('show');
+					setTimeout(function () { (document.getElementById(h === 'version' ? 'version' : 'sekmeler') || b).scrollIntoView(); }, 200);
+				}
+				$('[data-sekme]').on('click', function (e) { e.preventDefault(); if (location.hash === $(this).attr('href')) ac(); else location.hash = $(this).attr('href'); });
+				$(window).on('hashchange load', ac);
+			})();
+		</script>
+	</body>
+</html>
